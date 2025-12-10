@@ -1,0 +1,1 @@
+It is a web-based e-commerce platform that allows users to browse available products, add them to the cart, place orders with QR payment, and manage their accounts. Administrators can manage products and categories, view real-time analytics with interactive charts, update orders, and handle user accounts through a comprehensive dashboard.
